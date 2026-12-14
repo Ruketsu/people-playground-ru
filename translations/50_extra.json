@@ -1,0 +1,21 @@
+{
+ "Pin": "Гвоздь",
+ "Wooden pin": "Деревянный гвоздь",
+ "Rigid cable": "Жёсткий трос",
+ "Pins objects to the background or to other objects.  Allows rotation.": "Прибивает объекты к фону или к другим объектам. Позволяет вращение.",
+ "Destructible pin.": "Разрушаемый гвоздь.",
+ "Destructible steel fixed wiring.": "Разрушаемое жёсткое стальное крепление.",
+ "Indestructible rigid connection.": "Неразрушаемое жёсткое соединение.",
+ "A wire that transfers liquid between containers. Usually used to siphon blood from humans.": "Провод, который перекачивает жидкость между ёмкостями. Обычно им откачивают кровь у людей.",
+ "Propagates an activation trigger from one object to another. Direction in which you link the cables is relevant. Signal is on the green (main) channel.": "Передаёт сигнал активации от одного объекта к другому. Направление, в котором вы соединяете провода, имеет значение. Сигнал идёт по зелёному (основному) каналу.",
+ "It's a torch but that name is already used by the other torch.": "Это тоже факел, но название «факел» уже занято другим факелом.",
+ "Tall, relatively lightweight concrete slab. It is brittle, but its weight makes useful for buildings.": "Высокая и сравнительно лёгкая бетонная плита. Хрупкая, но благодаря весу пригодится для построек.",
+ "dead": "мёртв",
+ "Inactive": "Неактивно",
+ "CLEAR": "ОЧИСТИТЬ",
+ "Clears all debris and decals.": "Убирает все обломки и следы.",
+ "Clears everything.": "Очищает всё.",
+ "Access environment settings. These will only last for the current session.": "Настройки окружения. Действуют только до конца текущей сессии.",
+ "Leave the playground.": "Покинуть песочницу.",
+ "Opens the pause menu.": "Открывает меню паузы."
+}
