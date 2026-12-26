@@ -39,7 +39,7 @@ namespace RussianTranslation
 
     public class Translator : MonoBehaviour
     {
-        public const string Version = "1.0";
+        public const string Version = "1.1";
 
         private static Translator instance;
         private static string rootDir;

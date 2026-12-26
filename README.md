@@ -1,7 +1,7 @@
 # Русификатор People Playground
 
 Перевод интерфейса, меню, настроек, контекстных меню, названий и описаний предметов на русский язык.
-Проверен на версии игры **1.28** (Steam).
+Для версии игры **1.28** (Steam), включая декабрьское обновление 2026 года (сборка 27681857).
 
 ## Установка
 
@@ -45,6 +45,7 @@
 `RussianTranslation\ru_dump.json` появятся все непереведённые строки, которые встретились в игре (`missing`),
 и список предметов каталога (`catalog`). Для разработчика: `tools\prepare_work.py` превращает дамп
 в файлы-задания, `tools\check_work.py` проверяет перевод (теги, плейсхолдеры, переносы строк).
+После обновления игры `tools\new_strings.py` показывает строки из её файлов, которых ещё нет в словарях.
 Правила и терминология перевода — в [docs/TRANSLATING.md](docs/TRANSLATING.md). Исправления присылайте через Pull Request.
 
 ## Сборка из исходников
@@ -52,7 +53,7 @@
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools\build.ps1     # build\PPRus.dll (нужен только .NET Framework 4 из Windows)
 powershell -ExecutionPolicy Bypass -File tools\install.ps1   # установка в игру
-powershell -ExecutionPolicy Bypass -File tools\package.ps1   # архив dist\PPRus-1.0.zip
+powershell -ExecutionPolicy Bypass -File tools\package.ps1   # архив dist\PPRus-1.1.zip
 ```
 
 ## Лицензия

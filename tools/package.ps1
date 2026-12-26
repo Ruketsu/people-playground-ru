@@ -1,5 +1,5 @@
 ﻿# Собирает архив для раздачи: dist\PPRus-<версия>.zip
-param([string]$Version = "1.0")
+param([string]$Version = "1.1")
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $PSScriptRoot
 & (Join-Path $PSScriptRoot "build.ps1")
